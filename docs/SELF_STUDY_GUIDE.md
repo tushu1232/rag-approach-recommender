@@ -356,6 +356,9 @@ Contrast with `profile_docs_kb.json`: high unstructured + high ambiguity + NL �
 - [README.md](../README.md) — install, quick usage, tests.
 - [DECISION_POLICY.md](../DECISION_POLICY.md) — compact Mermaid diagrams.
 - [RELEASING.md](../RELEASING.md) — checklist before tagging a release.
+- [PYPI_SETUP.md](PYPI_SETUP.md) — PyPI trusted publishing and `PUBLISH_TO_PYPI`.
+- [GITHUB_SETUP.md](GITHUB_SETUP.md) — CI, tags, branch protection.
+- [CONTRIBUTING.md](../CONTRIBUTING.md) · [SECURITY.md](../SECURITY.md)
 - Source modules under `src/rag_recommender/` — authoritative behavior.
 
 ---

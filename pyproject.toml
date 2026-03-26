@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "rag-approach-recommender"
-version = "0.1.0"
+version = "0.1.1"
 description = "Recommend traditional, vectorless, or hybrid RAG from data-profile inputs"
 readme = "README.md"
 requires-python = ">=3.10"

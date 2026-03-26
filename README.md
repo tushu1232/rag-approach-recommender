@@ -1,5 +1,10 @@
 # RAG approach recommender
 
+[![CI](https://github.com/tushu1232/rag-approach-recommender/actions/workflows/ci.yml/badge.svg)](https://github.com/tushu1232/rag-approach-recommender/actions/workflows/ci.yml)
+[![Release](https://github.com/tushu1232/rag-approach-recommender/actions/workflows/release.yml/badge.svg)](https://github.com/tushu1232/rag-approach-recommender/actions/workflows/release.yml)
+[![PyPI](https://img.shields.io/pypi/v/rag-approach-recommender)](https://pypi.org/project/rag-approach-recommender/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+
 Takes **input data-point signals** that describe your corpus and query stream (structure vs prose, exact-ID needs, ambiguity, cost pressure, update cadence, query patterns, schema/graph availability). It scores **traditional (vector)**, **vectorless** (lexical / SQL / graph-style deterministic retrieval), and **hybrid**, then returns a **named outcome** with **citations**.
 
 This is a **transparent heuristic engine** (not ML-trained): coefficients live in [`src/rag_recommender/weights.py`](src/rag_recommender/weights.py) and are applied in [`scoring.py`](src/rag_recommender/scoring.py) and [`engine.py`](src/rag_recommender/engine.py).
@@ -8,13 +13,25 @@ This is a **transparent heuristic engine** (not ML-trained): coefficients live i
 
 **In-depth self-study:** [docs/SELF_STUDY_GUIDE.md](docs/SELF_STUDY_GUIDE.md) walks through concepts, every `DataProfile` field, scoring math, outcomes O1–O4, weights, calibration, worked examples, and study exercises.
 
-**GitHub / first release:** [docs/GITHUB_SETUP.md](docs/GITHUB_SETUP.md) — create the remote repo, push `main`, tag `v0.1.0`, and use CI + Release workflows.
+**GitHub / first release:** [docs/GITHUB_SETUP.md](docs/GITHUB_SETUP.md) — remote repo, `main`, version tags, CI + Release workflows.
+
+**PyPI publishing:** [docs/PYPI_SETUP.md](docs/PYPI_SETUP.md) — trusted publishing and the `PUBLISH_TO_PYPI` repository variable.
+
+**Contributing / security:** [CONTRIBUTING.md](CONTRIBUTING.md) · [SECURITY.md](SECURITY.md)
 
 ## Install
 
+From [PyPI](https://pypi.org/project/rag-approach-recommender/) (after the first successful publish):
+
+```bash
+pip install rag-approach-recommender
+```
+
+From a git checkout (editable, for development):
+
 ```bash
 cd rag-approach-recommender
-pip install -e .
+pip install -e ".[dev]"
 ```
 
 ## Usage
@@ -84,8 +101,8 @@ pip install -e ".[dev]"
 pytest tests --cov=rag_recommender --cov-report=term-missing -q
 ```
 
-See [RELEASING.md](RELEASING.md) for the full pre-release checklist. CI runs the same test and coverage gate on push/PR (see `.github/workflows/ci.yml`).
+See [RELEASING.md](RELEASING.md) for the pre-release checklist and [docs/PROJECT_CHECKLIST.md](docs/PROJECT_CHECKLIST.md) for a full maintainer “all boxes” list. CI runs on push/PR (`.github/workflows/ci.yml`).
 
 ## License
 
-MIT
+[MIT](LICENSE)
