@@ -1,0 +1,13 @@
+{
+  "name": "internal_wiki_qa",
+  "unstructured_text_fraction": 0.92,
+  "structured_or_tabular_fraction": 0.08,
+  "requires_exact_identifiers": 0.2,
+  "semantic_query_ambiguity": 0.78,
+  "cost_or_latency_pressure": 0.25,
+  "update_cadence": "periodic",
+  "dominant_query_pattern": "natural_language",
+  "has_declarative_schema": false,
+  "has_graph_or_relational_links": false,
+  "multilingual_or_noisy_text": false
+}

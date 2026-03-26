@@ -1,0 +1,13 @@
+{
+  "name": "erp_order_lookup",
+  "unstructured_text_fraction": 0.15,
+  "structured_or_tabular_fraction": 0.85,
+  "requires_exact_identifiers": 0.92,
+  "semantic_query_ambiguity": 0.22,
+  "cost_or_latency_pressure": 0.55,
+  "update_cadence": "near_realtime",
+  "dominant_query_pattern": "sql_like",
+  "has_declarative_schema": true,
+  "has_graph_or_relational_links": true,
+  "multilingual_or_noisy_text": false
+}

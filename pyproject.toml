@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-approach-recommender"
+version = "0.1.0"
+description = "Recommend traditional, vectorless, or hybrid RAG from data-profile inputs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["pydantic>=2.5.0,<3"]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4,<9",
+  "pytest-cov>=4.1,<7",
+]
+
+[project.scripts]
+rag-recommend = "rag_recommender.cli:main"
+rag-calibrate = "rag_recommender.calibrate:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q --strict-markers --import-mode=importlib"
+
+[tool.coverage.run]
+branch = true
+source = ["rag_recommender"]
+omit = ["*/rag_recommender/__main__.py"]
+
+[tool.coverage.report]
+fail_under = 88
+show_missing = true
+skip_covered = false
+exclude_lines = [
+  "pragma: no cover",
+  "if __name__ == .__main__.:",
+  "raise NotImplementedError",
+]

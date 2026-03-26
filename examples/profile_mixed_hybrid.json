@@ -1,0 +1,13 @@
+{
+  "name": "support_tickets_plus_kb",
+  "unstructured_text_fraction": 0.55,
+  "structured_or_tabular_fraction": 0.45,
+  "requires_exact_identifiers": 0.6,
+  "semantic_query_ambiguity": 0.65,
+  "cost_or_latency_pressure": 0.35,
+  "update_cadence": "frequent",
+  "dominant_query_pattern": "hybrid_queries",
+  "has_declarative_schema": true,
+  "has_graph_or_relational_links": true,
+  "multilingual_or_noisy_text": false
+}
